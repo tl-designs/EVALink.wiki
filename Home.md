@@ -10,6 +10,7 @@ About EVALink
 ## Operations Database 
 
 Systems and technologies
+* Deployment Stacks
 * Segments of EVALink System
 * System Context Diagram
 * Block Diagram
