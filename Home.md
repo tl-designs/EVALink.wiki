@@ -26,8 +26,6 @@ Project Management
 * Unity
 * LabNotebook
 
-## Code
-
 ## Community 
 * Discord server
 * Meeting Minutes
@@ -35,3 +33,4 @@ Project Management
 
 ## Glossary
 
+## Code
