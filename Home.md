@@ -23,10 +23,10 @@ Project Management
 * Trello Board
 
 ## Templates
-Commanders Report
-Engineers Report
-EVA Report
-Journalist Report
+* Commanders Report
+* Engineers Report
+* EVA Report
+* Journalist Report
 
 ## Tools
 * Oculus
