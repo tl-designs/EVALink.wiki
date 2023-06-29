@@ -22,6 +22,12 @@ Project Management
 * Team Roster
 * Trello Board
 
+## Templates
+Commanders Report
+Engineers Report
+EVA Report
+Journalist Report
+
 ## Tools
 * Oculus
 * Unity
@@ -33,5 +39,3 @@ Project Management
 * Google Drive
 
 ## Glossary
-
-## Code
