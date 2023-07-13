@@ -1,7 +1,7 @@
-**Date:** 5-21-2023
-**Crew:** 274
-**Sol:** 7
-**Authors:** Tony DiBernardo, Crew Journalist
+* **Date:** 5-21-2023
+* **Crew:** 274
+* **Sol:** 7
+* **Authors:** Tony DiBernardo, Crew Journalist
 
 Title: The Long Hike
 Crew 274 woke up this morning at 7:30am to the song “Take Me Home, Country Roads.” by John Denver. The crew got their surveys done, then made sure to get a decent breakfast before their 3-hour EVA.
