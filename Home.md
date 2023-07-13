@@ -9,7 +9,7 @@
 About EVALink
 * [Concept of Operations](https://docs.google.com/document/d/1UphB72prcQD0Qxw0wI7PGHq4SIi6rJJbngmwALe_Ik8/edit)
 * [Presentation given at Convention 2022](https://drive.google.com/drive/u/1/folders/1pMrk0jYkFXAndg1KIUipAVDRLWoBTZ3p)
-* Original proposal
+* [Original proposal](https://drive.google.com/drive/u/1/folders/1BA9zf7KgeMI3FppNqihKkv-kDcp2LdxR)
 * MDRS Handbook 2022-2023
 * MDRS 2022-2023 Crew Logistics Handbook
 
