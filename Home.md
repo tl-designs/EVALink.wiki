@@ -1,5 +1,11 @@
 # Welcome to the EVALink wiki!
 
+## Templates
+* [Commanders Report](https://github.com/tl-designs/EVALink/wiki/Commander-Report)
+* [Engineers Report](https://github.com/tl-designs/EVALink/wiki/Engineer-Report)
+* [EVA Report](https://github.com/tl-designs/EVALink/wiki/EVA-Report)
+* [Journalist Report](https://github.com/tl-designs/EVALink/wiki/Journalist-Report)
+
 About EVALink
 * Concept of Operations
 * Presentation given at Convention 2022
@@ -21,12 +27,6 @@ Project Management
 * Terms of reference
 * Team Roster
 * Trello Board
-
-## Templates
-* [Commanders Report](https://github.com/tl-designs/EVALink/wiki/Commander-Report)
-* [Engineers Report](https://github.com/tl-designs/EVALink/wiki/Engineer-Report)
-* [EVA Report](https://github.com/tl-designs/EVALink/wiki/EVA-Report)
-* [Journalist Report](https://github.com/tl-designs/EVALink/wiki/Journalist-Report)
 
 ## Tools
 * Oculus
