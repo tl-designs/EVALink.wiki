@@ -12,6 +12,7 @@ About EVALink
 * [Original proposal](https://drive.google.com/drive/u/1/folders/1BA9zf7KgeMI3FppNqihKkv-kDcp2LdxR)
 * MDRS Handbook 2022-2023
 * MDRS 2022-2023 Crew Logistics Handbook
+* EVA Map 2022
 
 ## Operations Database 
 
