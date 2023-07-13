@@ -1,7 +1,7 @@
-**Date:** 05-01-2023
-**Crew:** 281
-**Authors:** Ritupriya Patil (Executive Officer, EVA Lead), Ana Pires (Crew Scientist)
-**EVA:** #13
+* **Date:** 05-01-2023
+* **Crew:** 281
+* **Authors:** Ritupriya Patil (Executive Officer, EVA Lead), Ana Pires (Crew Scientist)
+* **EVA:** #13
 
 Purpose of EVA:
 
