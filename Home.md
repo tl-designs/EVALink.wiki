@@ -23,7 +23,7 @@ Project Management
 * Trello Board
 
 ## Templates
-* Commanders Report
+* [Commanders Report](https://github.com/tl-designs/EVALink/wiki/Commander-Report)
 * Engineers Report
 * EVA Report
 * Journalist Report
