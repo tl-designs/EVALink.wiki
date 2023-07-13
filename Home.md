@@ -25,7 +25,7 @@ Project Management
 ## Templates
 * [Commanders Report](https://github.com/tl-designs/EVALink/wiki/Commander-Report)
 * [Engineers Report](https://github.com/tl-designs/EVALink/wiki/Engineer-Report)
-* EVA Report
+* [EVA Report](https://github.com/tl-designs/EVALink/wiki/EVA-Report)
 * Journalist Report
 
 ## Tools
