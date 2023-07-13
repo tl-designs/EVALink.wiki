@@ -7,7 +7,7 @@
 * [Journalist Report](https://github.com/tl-designs/EVALink/wiki/Journalist-Report)
 
 About EVALink
-* Concept of Operations
+* [Concept of Operations](https://docs.google.com/document/d/1UphB72prcQD0Qxw0wI7PGHq4SIi6rJJbngmwALe_Ik8/edit)
 * Presentation given at Convention 2022
 * Original proposal
 * MDRS Handbook 2022-2023
