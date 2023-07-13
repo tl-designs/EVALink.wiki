@@ -11,7 +11,7 @@ About EVALink
 * [Presentation given at Convention 2022](https://drive.google.com/drive/u/1/folders/1pMrk0jYkFXAndg1KIUipAVDRLWoBTZ3p)
 * [Original proposal](https://drive.google.com/drive/u/1/folders/1BA9zf7KgeMI3FppNqihKkv-kDcp2LdxR)
 * [MDRS Handbook 2022-2023](https://github.com/tl-designs/EVALink/wiki/MDRS-Handbook-2022%E2%80%902023)
-* MDRS 2022-2023 Crew Logistics Handbook
+* [MDRS 2022-2023 Crew Logistics Handbook](https://github.com/tl-designs/EVALink/wiki/MDRS-Crew-Logistics-Book-2022%E2%80%902023)
 * EVA Map 2022
 
 ## Operations Database 
