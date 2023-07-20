@@ -7,6 +7,8 @@
 * [Journalist Report](https://github.com/tl-designs/EVALink/wiki/Journalist-Report)
 
 About EVALink
+* [EVALink ConOps V2](https://docs.google.com/document/d/1iHeHU83C4U50O2XzC3SVuT-8TZvnNWu2Pd5R52IkA_o/edit)
+* [EVALink System Needs Link Statement](https://docs.google.com/document/d/1eGMcxFoIn5pq23xA4Te6kofVh4dX1YqPSPHPWeO_JOg/edit)
 * [Concept of Operations](https://docs.google.com/document/d/1UphB72prcQD0Qxw0wI7PGHq4SIi6rJJbngmwALe_Ik8/edit)
 * [Presentation given at Convention 2022](https://drive.google.com/drive/u/1/folders/1pMrk0jYkFXAndg1KIUipAVDRLWoBTZ3p)
 * [Original proposal](https://drive.google.com/drive/u/1/folders/1BA9zf7KgeMI3FppNqihKkv-kDcp2LdxR)
@@ -17,6 +19,7 @@ About EVALink
 ## Operations Database 
 
 Systems and technologies
+* [Meshtastic Firmware](https://drive.google.com/drive/folders/1F9NjHdx_2FtwXI61zKpQQos1VqugDgwt)
 * Deployment Stacks
 * Segments of EVALink System
 * System Context Diagram
